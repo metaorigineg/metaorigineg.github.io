@@ -259,15 +259,16 @@
     "published": true
   },
   "sufra": {
-    "version": "1.6.3",
-    "date": "2026-11-13",
+    "version": "1.6.4",
+    "date": "2026-11-29",
     "sizeMB": 251,
     "file": "E:\\Setup Program Codeing\\Program End\\Meta Origin - Sufra\\Meta Origin - Sufra.rar",
     "kind": "RAR",
-    "asset": "Meta-Origin-Sufra-1.6.3.rar",
-    "tag": "sufra-v1.6.3",
+    "asset": "Meta-Origin-Sufra-1.6.4.rar",
+    "tag": "sufra-v1.6.4",
     "notes": [
-      "تحديثات أمنية وتحسينات عامة في البرنامج."
+      "تقرير «الحاجات المشبوهة» و«الرقابة» بقوا بيحسبوا يوم الشغل صح: اللي بيحصل بعد 12 بالليل لحد بداية اليوم بيظهر على يوم الشغل بتاعه (كان بيستخبى).",
+      "البرنامج أسرع في الشاشات اللي فيها مواعيد كتير."
     ],
     "published": true
   },
