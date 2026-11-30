@@ -124,13 +124,13 @@
     "published": true
   },
   "erp-garments": {
-    "version": "0.37.2",
+    "version": "0.37.4",
     "date": "2026-11-30",
-    "sizeMB": 342,
+    "sizeMB": 344,
     "file": "E:\\Setup Program Codeing\\Program End\\Meta Origin - ERP Garments\\Meta Origin - ERP Garments.rar",
     "kind": "RAR",
-    "asset": "Meta-Origin-ERP-Garments-0.37.2.rar",
-    "tag": "erp-garments-v0.37.2",
+    "asset": "Meta-Origin-ERP-Garments-0.37.4.rar",
+    "tag": "erp-garments-v0.37.4",
     "notes": [],
     "published": true
   },
