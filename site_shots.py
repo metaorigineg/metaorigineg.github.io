@@ -18,7 +18,7 @@ DIRS = {
     'erp': 'Meta Origin - ERP System', 'erp-garments': 'Meta Origin - ERP Garments', 'acc': 'Meta Origin - Acc', 'acc-new': 'Meta Origin - Acc New', 'stores': 'Meta Origin - Stores',
     'hotel': 'Meta Origin - Hotel', 'hotel-pro': 'Meta Origin - Hotel Pro', 'cashier': 'Meta Origin - Cashier', 'cashier-stores': 'Meta Origin - Cashier Stores',
     'cashier-lite': 'Meta Origin - Cashier Lite', 'cashier-clothes': 'Meta Origin - Cashier Clothes', 'restaurant': 'Meta Origin - Restaurant', 'restaurant-pos': 'Meta Origin - Restaurant POS',
-    'hr': 'Meta Origin - HR', 'hr-pro': 'Meta Origin - HR Pro', 'hr-enterprise': 'Meta Origin - HR SQL Server',
+    'hr': 'Meta Origin - HR', 'hr-pro': 'Meta Origin - HR Pro', 'hr-enterprise': 'Meta Origin - HR SQL Server', 'it-factory': 'Meta Origin - IT Factory',
 }
 MAX_W = 2560  # أكبر من كده مالوش لازمة على الشاشات (والملف بيكبر)
 QUALITY = 92

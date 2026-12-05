@@ -756,5 +756,27 @@
       "f": "shots/erp-garments/8.webp",
       "t": "الحسابات"
     }
+  ],
+  "it-factory": [
+    {
+      "f": "shots/it-factory/1.webp",
+      "t": "الرئيسية"
+    },
+    {
+      "f": "shots/it-factory/2.webp",
+      "t": "الأجهزة"
+    },
+    {
+      "f": "shots/it-factory/3.webp",
+      "t": "صفحة الجهاز"
+    },
+    {
+      "f": "shots/it-factory/4.webp",
+      "t": "التذاكر"
+    },
+    {
+      "f": "shots/it-factory/5.webp",
+      "t": "صحة الهاردات"
+    }
   ]
 }

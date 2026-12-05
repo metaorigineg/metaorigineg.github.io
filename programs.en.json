@@ -55,7 +55,8 @@
     "hr": "HR & payroll",
     "fitness": "Gyms & fitness",
     "legal": "Law & legal",
-    "transport": "Transport & fleets"
+    "transport": "Transport & fleets",
+    "it": "IT departments & networks"
   },
   "team": [
     {
@@ -794,6 +795,38 @@
         {
           "t": "Accounts & people",
           "d": "Journals, treasury, cheques and assets, attendance from fingerprint machines, payroll and bonuses."
+        }
+      ]
+    },
+    "it-factory": {
+      "name": "IT Factory — IT Department Management",
+      "category": "IT departments in companies & factories",
+      "short": "The whole IT department in one place: every PC's inventory, employees' tickets, disk health, live monitoring, and the domain, DHCP, firewall and antivirus.",
+      "about": "A program for the IT department of a company or factory: an inventory of every PC with its software, disks and network (sent by itself by a small program on each PC), support tickets from employees with a desktop icon, a chat with the technician and response times, disk health checked every hour with an alert before a disk fails, a media scan, live screens of the PCs, and commands and scripts on one PC or a group at once. Plus the domain (Active Directory), DHCP, the firewall (FortiGate), the antivirus (Kaspersky) and WE lines, alerts, reports, and the devices' lifecycle and warranty. It runs on a main PC and opens from any browser on the network; the PC program runs on Windows 7 to 11 and finds the main PC by itself. A backup every day (also on Google Drive / OneDrive), and the PCs update themselves from the main PC.",
+      "features": [
+        {
+          "t": "Device inventory",
+          "d": "Every PC with its specs, software, disks and network, sent by itself by a small program on each PC."
+        },
+        {
+          "t": "Support tickets",
+          "d": "The employee opens a ticket from a desktop icon with a picture; the technician answers in a chat, with response times (SLA)."
+        },
+        {
+          "t": "Disk health",
+          "d": "Checked every hour with an alert before a disk fails, and a media scan on the PCs."
+        },
+        {
+          "t": "Monitoring & control",
+          "d": "The PCs' screens live, and commands and scripts on one PC or all of them at once."
+        },
+        {
+          "t": "Domain & security",
+          "d": "Active Directory, DHCP, the FortiGate firewall, Kaspersky antivirus and WE lines from the same screen."
+        },
+        {
+          "t": "Backups & updates by itself",
+          "d": "A checked backup every day, also on Google Drive / OneDrive, and the PCs update from the main PC."
         }
       ]
     }

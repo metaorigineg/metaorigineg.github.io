@@ -45,7 +45,7 @@ const PLANS = fs.existsSync(PLANS_FILE) ? JSON.parse(fs.readFileSync(PLANS_FILE,
 // بيتحفظ في updates.json عشان البناء يشتغل حتى لو الفولدرات دي مش موجودة.
 const WN_KEY = { pharmacy: 'pharmacy', lawyer: 'lawyer', sufra: 'sufra', lab: 'lab', gym: 'gym', center: 'center', 'sales-erp': 'saleserp', vertex: 'vertex', clinic: 'clinic', school: 'school', erp: 'erp', acc: 'acc', 'acc-new': 'accnew', stores: 'stores',
   hotel: 'hotel', 'hotel-pro': 'hotelpro', cashier: 'cashier', 'cashier-stores': 'kashier', 'cashier-lite': 'cashierlite', 'cashier-clothes': 'clothes',
-  restaurant: 'restaurant', hr: 'hr', 'hr-pro': 'hrpro', 'hr-enterprise': 'hrenterprise', 'erp-garments': 'erpgarments' };
+  restaurant: 'restaurant', hr: 'hr', 'hr-pro': 'hrpro', 'hr-enterprise': 'hrenterprise', 'erp-garments': 'erpgarments', 'it-factory': 'itfactory' };
 const UPDATES_FILE = path.join(HERE, 'updates.json');
 let UPDATES = {};
 try { UPDATES = JSON.parse(fs.readFileSync(UPDATES_FILE, 'utf8')); } catch { /* أول مرة */ }
@@ -794,6 +794,7 @@ function homePage() {
     ['company', 'fa-calculator', 'حسابات شركة', 'Company accounting', ['acc', 'acc-new']],
     ['company', 'fa-id-card', 'مرتبات وحضور وبصمة', 'Payroll, attendance & fingerprint', ['hr-pro', 'hr', 'hr-enterprise']],
     ['company', 'fa-truck-moving', 'شركة نقل أو أسطول نقل ثقيل', 'Transport company or truck fleet', ['masar']],
+    ['company', 'fa-network-wired', 'قسم IT في شركة أو مصنع (أجهزة، تذاكر، دومين، فايروول)', 'An IT department (PCs, tickets, domain, firewall)', ['it-factory']],
     ['services', 'fa-scale-balanced', 'مكتب محاماة', 'Law office', ['lawyer']],
     ['services', 'fa-school', 'مدرسة أو جامعة', 'School or university', ['school']],
     ['services', 'fa-chalkboard-user', 'سنتر تعليمي أو دروس', 'Learning center or tutoring', ['center']],

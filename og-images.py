@@ -6,7 +6,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 END = os.path.join(HERE, '..', 'Program End')
 MAP = {'pharmacy': 'Pharmacy', 'lawyer': 'Lawyer', 'sufra': 'Sufra', 'lab': 'Lab', 'gym': 'Gym', 'center': 'Center', 'sales-erp': 'Sales ERP', 'vertex': 'Vertex ERP', 'clinic': 'Clinic', 'school': 'School', 'erp': 'ERP System', 'acc': 'Acc', 'acc-new': 'Acc New',
        'stores': 'Stores', 'hotel': 'Hotel', 'hotel-pro': 'Hotel Pro', 'cashier': 'Cashier', 'cashier-stores': 'Cashier Stores', 'cashier-lite': 'Cashier Lite',
-       'cashier-clothes': 'Cashier Clothes', 'restaurant': 'Restaurant', 'restaurant-pos': 'Restaurant POS', 'hr': 'HR', 'hr-pro': 'HR Pro', 'hr-enterprise': 'HR Enterprise'}
+       'cashier-clothes': 'Cashier Clothes', 'restaurant': 'Restaurant', 'restaurant-pos': 'Restaurant POS', 'hr': 'HR', 'hr-pro': 'HR Pro', 'hr-enterprise': 'HR Enterprise', 'it-factory': 'IT Factory'}
 out = os.path.join(HERE, 'img', 'og'); os.makedirs(out, exist_ok=True)
 for slug, name in MAP.items():
     d = os.path.join(END, 'Meta Origin - ' + name, 'صور الدعاية', 'عريض 1200×630')
