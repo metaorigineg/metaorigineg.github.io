@@ -367,5 +367,16 @@
       "تحديثات أمنية وتحسينات عامة في البرنامج."
     ],
     "published": true
+  },
+  "it-factory": {
+    "version": "1.0.0",
+    "date": "2026-12-07",
+    "sizeMB": 239,
+    "file": "E:\\Setup Program Codeing\\Program End\\Meta Origin - IT Factory\\Meta Origin - IT Factory.rar",
+    "kind": "RAR",
+    "asset": "Meta-Origin-IT-Factory-1.0.0.rar",
+    "tag": "it-factory-v1.0.0",
+    "notes": [],
+    "published": true
   }
 }
