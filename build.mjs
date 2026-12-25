@@ -201,7 +201,7 @@ ${arOnly ? '' : `    <link rel="alternate" hreflang="ar" href="${SITE}${sub}">
 function header(base, { back, sub = '' } = {}) {
   return `
     <header class="w-full border-b border-gray-800/60 bg-darkbg/80 backdrop-blur-md sticky top-0 z-50">
-        <div class="max-w-6xl mx-auto px-4 py-3 flex justify-between items-center gap-3">
+        <div class="max-w-[1400px] mx-auto px-4 py-3 flex justify-between items-center gap-3">
             <a href="${LANG === 'en' ? base + 'en/' : base}" class="flex items-center gap-3">
                 <img src="${base}img/company-logo.png" alt="Meta Origin" class="w-10 h-10 object-cover rounded-xl bg-gray-900 border border-gray-800 p-0.5">
                 <div>
@@ -844,7 +844,7 @@ ${PICKER.map(featured).join('\n')}
     contactPoint: { '@type': 'ContactPoint', telephone: `+20${D.company.whatsapp.replace(/^0/, '')}`, contactType: 'customer support', availableLanguage: ['Arabic', 'English'] },
   }, { '@context': 'https://schema.org', '@type': 'WebSite', name: 'Meta Origin', url: SITE, inLanguage: LANG }];
   return head({ title: L('Meta Origin | برامج إدارة الشركات والمحلات', 'Meta Origin | Business management software'), desc: company('about'), accent: '#3b82f6', base, image: 'img/company-logo.png', ld }) + header(base) + `
-    <main class="max-w-6xl mx-auto px-4 py-10 w-full space-y-14">
+    <main class="max-w-[1400px] mx-auto px-4 py-10 w-full space-y-14">
         <section class="text-center space-y-6">
             <img src="${base}img/company-logo.png" alt="Meta Origin" class="w-20 h-20 md:w-24 md:h-24 mx-auto rounded-3xl border border-gray-800 bg-gray-900 p-1 glow-effect">
             <div class="space-y-4">
@@ -873,7 +873,7 @@ ${picker}
             </div>
 ${cats.map((c) => `            <div data-cat="${c.id}" class="space-y-4">
                 <h3 class="text-lg font-extrabold text-gray-200 flex items-center gap-2"><span class="w-2.5 h-2.5 rounded-full" style="background:#3b82f6"></span>${esc(c.name)}</h3>
-                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4">
 ${c.items.map(card).join('\n')}
                 </div>
             </div>`).join('\n')}
@@ -993,7 +993,7 @@ function comparePage() {
   const base = L('../', '../../');
   const home = homeOf(base);
   return head({ title: L('مقارنة البرامج | Meta Origin', 'Compare programs | Meta Origin'), desc: L('الفرق بين برامج Meta Origin القريبة من بعض: الكاشيرات، الفنادق، الحسابات، والمصانع — عشان تختار المناسب.', 'The difference between similar Meta Origin programs: cashiers, hotels, accounting and factories.'), accent: '#3b82f6', base, image: 'img/company-logo.png', sub: 'compare/' }) + header(base, { back: true, sub: 'compare/' }) + `
-    <main class="max-w-6xl mx-auto px-4 py-10 w-full space-y-12">
+    <main class="max-w-[1400px] mx-auto px-4 py-10 w-full space-y-12">
         <section class="text-center space-y-3">
             <h1 class="text-3xl md:text-5xl font-black text-white flex items-center justify-center gap-3"><i class="fa-solid fa-scale-balanced acc"></i>${L('مقارنة البرامج', 'Compare programs')}</h1>
             <p class="text-gray-400 max-w-2xl mx-auto">${L('محتار بين برنامجين شبه بعض؟ هنا الفرق بينهم ميزة ميزة — البيع والمخزون والفلوس والرقابة والأجهزة.', 'Torn between two similar programs? Here is the difference feature by feature — selling, stock, money, control and PCs.')}</p>
