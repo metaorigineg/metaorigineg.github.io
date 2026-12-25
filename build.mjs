@@ -1143,15 +1143,15 @@ function termsPage() {
   return head({ title: 'شروط الاستخدام | Meta Origin', desc: 'شروط استخدام برامج Meta Origin والنسخ على النت — Terms of Use', accent: '#3b82f6', base, image: 'img/company-logo.png' }) + header(base, { back: true, sub: '' }) + `
     <main class="max-w-4xl mx-auto px-4 py-10 space-y-6 w-full">
         <h1 class="text-3xl md:text-4xl font-black text-white">شروط الاستخدام</h1>
-        <p class="text-gray-400">آخر تحديث: 16 نوفمبر 2026 — تنطبق على برامج Meta Origin والنسخ على النت (زي الصيدليات أونلاين). باستخدامك للبرنامج انت موافق على الشروط دي و<a class="acc underline" href="${base}privacy/">سياسة الخصوصية</a>.</p>
+        <p class="text-gray-400">آخر تحديث: 25 ديسمبر 2026 — تنطبق على برامج Meta Origin والنسخ على النت (زي الصيدليات أونلاين). باستخدامك للبرنامج انت موافق على الشروط دي و<a class="acc underline" href="${base}privacy/">سياسة الخصوصية</a>.</p>
 ${sec('الحساب', ul([
   'لازم البيانات اللي بتسجّل بيها تكون صحيحة، والإيميل حقيقي وبتاعك (بيتأكد بكود).',
   'انت مسئول عن كلمات السر بتاعتك وبتاعة موظفينك، وعن الأجهزة اللي بتربطها بحسابك. ننصح بتشغيل «التحقق بخطوتين».',
   'التجربة المجانية 14 يوم لكل إيميل على كل برنامج — مرة واحدة.',
 ]))}
 ${sec('الاشتراك والدفع', ul([
-  'بعد التجربة البرنامج بيشتغل بالاشتراك (شهري أو سنوي) حسب الباقة والأسعار المعلنة وقت الاشتراك. الدفع يا إما أونلاين بالكارت من صفحة الاشتراك، يا إما بالتواصل معانا (واتساب) والتفعيل من عندنا.',
-  'الدفع الأونلاين بالكارت بيتم عن طريق شركة دفع معتمدة، وبيانات الكارت بتتكتب في صفحة الدفع بتاعتها بس ومابتوصلناش. كل الأسعار بالجنيه المصري.',
+  'بعد التجربة البرنامج بيشتغل بالاشتراك (شهري أو سنوي) حسب الباقة والأسعار المعلنة وقت الاشتراك. الدفع والتفعيل عن طريق الواتساب بس حاليًا: بتكلّمنا، وبنتفق معاك على طريقة الدفع، وبنفعّل الاشتراك من عندنا.',
+  'مفيش دفع بالكارت على الموقع ولا جوّه البرامج، ومابنطلبش بيانات كارتك. كل الأسعار بالجنيه المصري.',
   'لو الاشتراك خلص البرنامج بيتقفل لحد التجديد — والبيانات بتفضل محفوظة ومش بتتمسح.',
   'الاسترداد خلال 14 يوم من الدفع والإلغاء في أي وقت — التفاصيل في <a class="acc underline" href="../refund/">سياسة الاسترداد والإلغاء</a>.',
 ]))}
@@ -1173,15 +1173,15 @@ ${sec('التواصل', `<p class="text-gray-300 leading-8">لأي سؤال أو
 
         <div dir="ltr" lang="en" class="space-y-6 pt-6 text-left">
         <h1 class="text-3xl md:text-4xl font-black text-white">Terms of Use</h1>
-        <p class="text-gray-400">Last updated: November 16, 2026 — applies to Meta Origin programs and online editions. By using the program you agree to these terms and the <a class="acc underline" href="${base}privacy/">Privacy Policy</a>.</p>
+        <p class="text-gray-400">Last updated: December 25, 2026 — applies to Meta Origin programs and online editions. By using the program you agree to these terms and the <a class="acc underline" href="${base}privacy/">Privacy Policy</a>.</p>
 ${sec('Account', ul([
   'Sign-up details must be correct, and the email must be real and yours (it is confirmed with a code).',
   'You are responsible for your and your staff\'s passwords and for the devices you link to your account. We recommend turning on two-step login.',
   'The free trial is 14 days per email per program — once.',
 ]))}
 ${sec('Subscription and payment', ul([
-  'After the trial the program works by subscription (monthly or yearly) according to the plan and prices published at the time. You can pay online by card from the subscription page, or arrange payment with us (WhatsApp) and we activate the subscription.',
-  'Online card payments go through a licensed payment company; card details are entered on its payment page only and never reach us. All prices are in Egyptian pounds (EGP).',
+  'After the trial the program works by subscription (monthly or yearly) according to the plan and prices published at the time. Payment and activation are currently through WhatsApp only: you message us, we agree on the payment method with you, and we activate the subscription.',
+  'There is no card payment on the site or inside the programs, and we never ask for your card details. All prices are in Egyptian pounds (EGP).',
   'When the subscription ends the program locks until renewal — the data is kept, not deleted.',
   'Refunds within 14 days of payment and cancellation at any time — see the <a class="acc underline" href="../refund/">Refund & Cancellation Policy</a>.',
 ]))}
@@ -1319,24 +1319,24 @@ const pages = {
     ar: [['قبل الدفع', ['كل برنامج ليه تجربة مجانية 14 يوم بكل الأجزاء، من غير كارت ولا دفع — عشان تتأكد إنه مناسب ليك قبل ما تدفع.']],
       ['الاسترداد', ['تقدر تطلب استرداد المبلغ بالكامل خلال 14 يوم من تاريخ الدفع، من غير ما تقول السبب.',
         'بعد الـ 14 يوم مفيش استرداد عن المدة اللي اتستخدمت من الاشتراك.',
-        'المبلغ بيرجع بنفس طريقة الدفع (نفس الكارت) خلال 7 لـ 14 يوم عمل من موافقتنا، حسب البنك.',
+        'المبلغ بيرجع بنفس طريقة الدفع خلال 7 لـ 14 يوم عمل من موافقتنا، حسب البنك.',
         'طلب الاسترداد بيتبعت على الإيميل أو الواتساب برقم العملية والإيميل اللي اشتركت بيه.']],
       ['الإلغاء', ['تقدر تلغي الاشتراك في أي وقت؛ الإلغاء بيوقف التجديد الجاي، والبرنامج بيفضل شغال لحد آخر المدة المدفوعة.',
         'بعد انتهاء الاشتراك بياناتك بتفضل محفوظة ومش بتتمسح، وتقدر تنزّل نسخة منها أو تجدّد في أي وقت.',
         'لو عايز تمسح حسابك وبياناتك نهائيًا ابعتلنا طلب.']],
       ['للتواصل', `<p>${mailA(D.company.emails.find((e) => /support|sales/.test(e)) || D.company.emails[0])} — ${phoneA()}</p>`]],
     en: [['Before paying', ['Every program has a free 14-day trial with all its parts, with no card and no payment — so you can make sure it fits before you pay.']],
-      ['Refunds', ['You can ask for a full refund within 14 days of the payment date, with no reason needed.', 'After 14 days, the part of the subscription already used is not refunded.', 'The amount goes back by the same payment method (the same card) within 7 to 14 working days of our approval, depending on the bank.', 'Send the refund request by e-mail or WhatsApp with the transaction number and the e-mail you subscribed with.']],
+      ['Refunds', ['You can ask for a full refund within 14 days of the payment date, with no reason needed.', 'After 14 days, the part of the subscription already used is not refunded.', 'The amount goes back by the same payment method within 7 to 14 working days of our approval, depending on the bank.', 'Send the refund request by e-mail or WhatsApp with the transaction number and the e-mail you subscribed with.']],
       ['Cancellation', ['You can cancel the subscription at any time; cancelling stops the next renewal and the program keeps working until the end of the paid period.', 'After the subscription ends your data is kept, not deleted; you can download a copy or renew at any time.', 'To delete your account and data for good, send us a request.']],
       ['Contact', `<p>${mailA(D.company.emails.find((e) => /support|sales/.test(e)) || D.company.emails[0])} — ${phoneA()}</p>`]] },
   delivery: { titleAr: 'سياسة التسليم', titleEn: 'Delivery & Shipping Policy', desc: 'سياسة التسليم — Delivery & Shipping Policy',
     ar: [['منتجاتنا رقمية', ['كل منتجاتنا برامج بتتسلّم أونلاين — مفيش منتجات بتتشحن ولا مصاريف شحن.']],
-      ['إزاي بيوصلك', ['النسخة اللي على النت: بتشتغل فورًا بعد الدفع على نفس حسابك.',
+      ['إزاي بيوصلك', ['النسخة اللي على النت: بنفعّل الاشتراك على نفس حسابك بعد ما نأكد الدفع معاك على الواتساب.',
         'برامج الكمبيوتر: بتحمّل البرنامج من صفحته على الموقع، والترخيص بيتفعّل على جهازك لوحده من النت (أو بيتبعتلك على الإيميل أو الواتساب) خلال 24 ساعة كحد أقصى من تأكيد الدفع.',
         'التركيب والتدريب (لو اتفقنا عليهم) بيتحددوا معاك بالتليفون، أونلاين أو في مكانك.']],
       ['لو حاجة ماوصلتش', [`لو الترخيص ماتفعّلش خلال 24 ساعة كلّمنا على ${phoneA()} أو ${mailA(D.company.emails[0])}.`]]],
     en: [['Digital products', ['All our products are software delivered online — nothing is shipped and there are no shipping fees.']],
-      ['How you receive it', ['Online edition: works at once after payment, on the same account.', 'Desktop programs: download the program from its page on this site; the licence activates on your PC by itself over the internet (or is sent to you by e-mail or WhatsApp) within 24 hours at most of the payment being confirmed.', 'Installation and training (when agreed) are arranged with you by phone, online or on site.']],
+      ['How you receive it', ['Online edition: we activate the subscription on the same account once the payment is confirmed with you on WhatsApp.', 'Desktop programs: download the program from its page on this site; the licence activates on your PC by itself over the internet (or is sent to you by e-mail or WhatsApp) within 24 hours at most of the payment being confirmed.', 'Installation and training (when agreed) are arranged with you by phone, online or on site.']],
       ['If something did not arrive', [`If the licence is not active within 24 hours, contact us at ${phoneA()} or ${mailA(D.company.emails[0])}.`]]] },
 };
 function base0() { return '../'; }
