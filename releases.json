@@ -28,14 +28,15 @@
     "published": true
   },
   "sales-erp": {
-    "version": "1.12.0",
+    "version": "1.12.1",
     "date": "2026-12-27",
     "sizeMB": 234,
     "file": "E:\\Setup Program Codeing\\Program End\\Meta Origin - Sales ERP\\Meta Origin - Sales ERP.rar",
     "kind": "RAR",
-    "asset": "Meta-Origin-Sales-ERP-1.12.0.rar",
-    "tag": "sales-erp-v1.12.0",
+    "asset": "Meta-Origin-Sales-ERP-1.12.1.rar",
+    "tag": "sales-erp-v1.12.1",
     "notes": [
+      "شاشة «عندي حساب»: الروابط والأيقونات بقت واضحة في الثيم الفاتح.",
       "مراكز التكلفة: وزّع المصاريف، وحدّد مركز للفاتورة، وموازنة وأرباح لكل مركز.",
       "خط سير المندوب: عملاء النهارده على الموبايل، والزيارات بمكانها، ومتابعة المدير.",
       "التزامن مع النسخة اللي على النت بقى لحظي: اللي يتسجّل على الكمبيوتر يظهر على النت والعكس، والشاشة المفتوحة بتتحدّث لوحدها من غير ريفرش.",
@@ -51,14 +52,15 @@
     "published": true
   },
   "vertex": {
-    "version": "1.4.0",
+    "version": "1.4.1",
     "date": "2026-12-27",
     "sizeMB": 245,
     "file": "E:\\Setup Program Codeing\\Program End\\Meta Origin - Vertex ERP\\Meta Origin - Vertex ERP.rar",
     "kind": "RAR",
-    "asset": "Meta-Origin-Vertex-ERP-1.4.0.rar",
-    "tag": "vertex-v1.4.0",
+    "asset": "Meta-Origin-Vertex-ERP-1.4.1.rar",
+    "tag": "vertex-v1.4.1",
     "notes": [
+      "شاشة «عندي حساب»: الروابط والأيقونات بقت واضحة في الثيم الفاتح.",
       "تخطيط الخامات: من أوامر البيع لأوامر الإنتاج والشراء.",
       "العملاء المحتملين، والجدول الزمني للمشاريع.",
       "التزامن مع النسخة اللي على النت بقى لحظي: اللي يتسجّل على الكمبيوتر يظهر على النت والعكس، والشاشة المفتوحة بتتحدّث لوحدها من غير ريفرش.",
@@ -217,13 +219,13 @@
     "published": true
   },
   "erp-garments": {
-    "version": "0.43.0",
+    "version": "0.43.1",
     "date": "2026-12-27",
     "sizeMB": 357,
     "file": "E:\\Setup Program Codeing\\Program End\\Meta Origin - ERP Garments\\Meta Origin - ERP Garments.rar",
     "kind": "RAR",
-    "asset": "Meta-Origin-ERP-Garments-0.43.0.rar",
-    "tag": "erp-garments-v0.43.0",
+    "asset": "Meta-Origin-ERP-Garments-0.43.1.rar",
+    "tag": "erp-garments-v0.43.1",
     "notes": [],
     "published": true
   },
@@ -586,14 +588,16 @@
     "published": false
   },
   "gym": {
-    "version": "1.8.0",
+    "version": "1.8.1",
     "date": "2026-12-27",
     "sizeMB": 246,
     "file": "E:\\Setup Program Codeing\\Program End\\Meta Origin - Gym\\Meta Origin - Gym.rar",
     "kind": "RAR",
-    "asset": "Meta-Origin-Gym-1.8.0.rar",
-    "tag": "gym-v1.8.0",
+    "asset": "Meta-Origin-Gym-1.8.1.rar",
+    "tag": "gym-v1.8.1",
     "notes": [
+      "أول تشغيل: بعد ما تفتح بياناتك القديمة أو ترجّع نسخة، البرنامج بيوديك لصفحة الدخول على طول.",
+      "شاشة «عندي حساب»: الروابط والأيقونات بقت واضحة في الثيم الفاتح.",
       "التزامن مع النسخة اللي على النت بقى لحظي: اللي يتسجّل على الكمبيوتر يظهر على النت والعكس، والشاشة المفتوحة بتتحدّث لوحدها من غير ريفرش.",
       "جهاز جديد وعندك حساب على النت؟ من أول تشغيل اختار «عندي حساب»، ادخل بيه، وبياناتك بتنزل والجهاز بيتربط لوحده.",
       "الشاشات المفتوحة بتتحدّث لوحدها لما جهاز تاني على الشبكة يحفظ حاجة.",
@@ -608,14 +612,16 @@
     "published": true
   },
   "center": {
-    "version": "1.10.0",
+    "version": "1.10.1",
     "date": "2026-12-27",
     "sizeMB": 247,
     "file": "E:\\Setup Program Codeing\\Program End\\Meta Origin - Center\\Meta Origin - Center.rar",
     "kind": "RAR",
-    "asset": "Meta-Origin-Center-1.10.0.rar",
-    "tag": "center-v1.10.0",
+    "asset": "Meta-Origin-Center-1.10.1.rar",
+    "tag": "center-v1.10.1",
     "notes": [
+      "أول تشغيل: بعد ما تفتح بياناتك القديمة أو ترجّع نسخة، البرنامج بيوديك لصفحة الدخول على طول.",
+      "شاشة «عندي حساب»: الروابط والأيقونات بقت واضحة في الثيم الفاتح.",
       "صفحة المدرس: مجموعاته والحضور ومستحقاته، من البرنامج ومن الموبايل.",
       "التزامن مع النسخة اللي على النت بقى لحظي: اللي يتسجّل على الكمبيوتر يظهر على النت والعكس، والشاشة المفتوحة بتتحدّث لوحدها من غير ريفرش.",
       "جهاز جديد وعندك حساب على النت؟ من أول تشغيل اختار «عندي حساب»، ادخل بيه، وبياناتك بتنزل والجهاز بيتربط لوحده.",
