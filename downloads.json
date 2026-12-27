@@ -3,8 +3,9 @@
   "school": 39,
   "sales-erp": 67,
   "it-factory": 143,
-  "hr": 34,
-  "hr-enterprise": 31,
+  "hr": 36,
+  "hr-pro": 46,
+  "hr-enterprise": 33,
   "hotel": 64,
   "hotel-pro": 49,
   "gym": 34,
@@ -27,6 +28,5 @@
   "acc-new": 56,
   "restaurant-pos-vip": 12,
   "masar-android": 2,
-  "restaurant-pos": 39,
-  "hr-pro": 46
+  "restaurant-pos": 39
 }

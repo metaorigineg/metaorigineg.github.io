@@ -517,7 +517,7 @@
   "hr-pro": {
     "version": "0.14.0",
     "date": "2026-12-27",
-    "sizeMB": 355,
+    "sizeMB": 356,
     "file": "E:\\Setup Program Codeing\\Program End\\Meta Origin - HR Pro\\Meta Origin - HR Pro.rar",
     "kind": "RAR",
     "asset": "Meta-Origin-HR-Pro-0.14.0.rar",
@@ -532,7 +532,7 @@
       "بعد تسجيل الدخول بتدخل على البرنامج على طول، من غير صفحة بيانات.",
       "في أول تشغيل: بيلاقي نسخة بياناتك القديمة على الجهاز لوحده ويفتحها."
     ],
-    "published": false
+    "published": true
   },
   "hr-enterprise": {
     "version": "1.10.0",
