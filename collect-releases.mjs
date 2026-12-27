@@ -37,8 +37,12 @@ try {
 } catch (e) { console.log('whats-new:', e.message); }
 
 const ver = (file) => execFileSync('powershell', ['-NoProfile', '-Command', `(Get-Item -LiteralPath '${file.replace(/'/g, "''")}').VersionInfo.ProductVersion`], { encoding: 'utf8' }).trim().replace(/\+.*$/, '');
+// البرامج اللي بتتنشر دلوقتي (node collect-releases.mjs <slug>…): غيرهم بيفضل على آخر إصدار منشور، حتى لو اتبنى إصدار أجدد لسه
+// ماترفعش (2026-12-27: النشر على دفعات كان بيشيل زرار التحميل من صفحات الباقي لحد ما دورهم ييجي). من غير أسماء = الكل من Program End.
+const ONLY = process.argv.slice(2);
 const out = {};
 for (const p of D.programs) {
+  if (ONLY.length && !ONLY.includes(p.slug) && old[p.slug]) { out[p.slug] = old[p.slug]; continue; }
   const [dir, key] = MAP[p.slug] || [];
   const file = dir && path.join(END, dir, `${dir} Setup.exe`);
   if (!file || !fs.existsSync(file)) { console.log('مفيش معالج:', p.slug); continue; }
