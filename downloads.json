@@ -1,14 +1,16 @@
 {
   "vertex": 52,
-  "school": 36,
+  "school": 38,
   "sales-erp": 67,
   "it-factory": 143,
-  "hotel": 60,
+  "hotel": 64,
   "hotel-pro": 49,
   "gym": 34,
+  "erp": 59,
   "erp-garments": 93,
-  "clinic": 48,
+  "clinic": 50,
   "center": 34,
+  "acc": 52,
   "sufra": 64,
   "stores": 61,
   "restaurant": 51,
@@ -26,7 +28,5 @@
   "hr": 34,
   "hr-enterprise": 31,
   "restaurant-pos": 39,
-  "hr-pro": 46,
-  "erp": 59,
-  "acc": 52
+  "hr-pro": 46
 }
