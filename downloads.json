@@ -1,4 +1,6 @@
 {
+  "it-factory": 140,
+  "erp-garments": 90,
   "sufra": 58,
   "stores": 55,
   "restaurant": 45,
@@ -11,8 +13,6 @@
   "cashier-lite": 51,
   "cashier-clothes": 22,
   "acc-new": 52,
-  "it-factory": 140,
-  "erp-garments": 90,
   "restaurant-pos-vip": 12,
   "masar-android": 2,
   "hr": 34,
