@@ -417,7 +417,7 @@
   "hotel": {
     "version": "1.20.0",
     "date": "2026-12-27",
-    "sizeMB": 332,
+    "sizeMB": 334,
     "file": "E:\\Setup Program Codeing\\Program End\\Meta Origin - Hotel\\Meta Origin - Hotel.rar",
     "kind": "RAR",
     "asset": "Meta-Origin-Hotel-1.20.0.rar",
@@ -435,7 +435,7 @@
       "الشباك بيترسم كامل بلون واحد (كان بيسيب جزء بلون تاني على Remote Desktop).",
       "«عندي حساب أو بيانات قبل كده» في أول تشغيل: بيلاقي بياناتك القديمة على الجهاز لوحده ويفتحها، أو تدخل بحسابك على النت على طول."
     ],
-    "published": false
+    "published": true
   },
   "hotel-pro": {
     "version": "3.23.0",
