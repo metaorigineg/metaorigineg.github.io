@@ -278,14 +278,16 @@
     "published": true
   },
   "stores": {
-    "version": "1.16.0",
+    "version": "1.16.1",
     "date": "2026-12-27",
     "sizeMB": 166,
     "file": "E:\\Setup Program Codeing\\Program End\\Meta Origin - Stores\\Meta Origin - Stores.rar",
     "kind": "RAR",
-    "asset": "Meta-Origin-Stores-1.16.0.rar",
-    "tag": "stores-v1.16.0",
+    "asset": "Meta-Origin-Stores-1.16.1.rar",
+    "tag": "stores-v1.16.1",
     "notes": [
+      "أول تشغيل: بعد ما تفتح بياناتك القديمة أو ترجّع نسخة، البرنامج بيوديك لصفحة الدخول على طول.",
+      "شاشة «عندي حساب»: الروابط والأيقونات بقت واضحة في الثيم الفاتح.",
       "التزامن مع النسخة اللي على النت بقى لحظي: اللي يتسجّل على الكمبيوتر يظهر على النت والعكس، والشاشة المفتوحة بتتحدّث لوحدها من غير ريفرش.",
       "جهاز جديد وعندك حساب على النت؟ من أول تشغيل اختار «عندي حساب»، ادخل بيه، وبياناتك بتنزل والجهاز بيتربط لوحده.",
       "أجهزة الشبكة بتشوف التعديلات أول ما تحصل.",
@@ -470,14 +472,16 @@
     "published": true
   },
   "hotel": {
-    "version": "1.20.0",
+    "version": "1.20.1",
     "date": "2026-12-27",
     "sizeMB": 334,
     "file": "E:\\Setup Program Codeing\\Program End\\Meta Origin - Hotel\\Meta Origin - Hotel.rar",
     "kind": "RAR",
-    "asset": "Meta-Origin-Hotel-1.20.0.rar",
-    "tag": "hotel-v1.20.0",
+    "asset": "Meta-Origin-Hotel-1.20.1.rar",
+    "tag": "hotel-v1.20.1",
     "notes": [
+      "أول تشغيل: بعد ما تفتح بياناتك القديمة أو ترجّع نسخة، البرنامج بيوديك لصفحة الدخول على طول.",
+      "شاشة «عندي حساب»: الروابط والأيقونات بقت واضحة في الثيم الفاتح.",
       "النزيل يسجّل بياناته بلينك قبل ما يوصل، وخدمة الغرف من موبايله.",
       "كشف النزلاء اليومي للجهات المختصة.",
       "رسايل واتساب التلقائية من الجهاز الرئيسي.",
@@ -493,14 +497,15 @@
     "published": true
   },
   "hotel-pro": {
-    "version": "3.23.0",
+    "version": "3.23.1",
     "date": "2026-12-27",
     "sizeMB": 236,
     "file": "E:\\Setup Program Codeing\\Program End\\Meta Origin - Hotel Pro\\Meta Origin - Hotel Pro.rar",
     "kind": "RAR",
-    "asset": "Meta-Origin-Hotel-Pro-3.23.0.rar",
-    "tag": "hotel-pro-v3.23.0",
+    "asset": "Meta-Origin-Hotel-Pro-3.23.1.rar",
+    "tag": "hotel-pro-v3.23.1",
     "notes": [
+      "شاشة «عندي حساب»: الروابط والأيقونات بقت واضحة في الثيم الفاتح.",
       "صفحة حجز للنزلاء: يشوفوا الغرف الفاضية والأسعار ويبعتوا طلب، والاستقبال يقبله.",
       "ربط تقويم Booking و Airbnb (لينك iCal).",
       "كشف النزلاء اليومي للجهات المختصة.",
