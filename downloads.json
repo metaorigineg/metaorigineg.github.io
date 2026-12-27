@@ -1,11 +1,13 @@
 {
-  "vertex": 49,
+  "vertex": 52,
+  "school": 36,
   "sales-erp": 67,
   "it-factory": 143,
   "hotel": 60,
-  "hotel-pro": 46,
+  "hotel-pro": 49,
   "gym": 34,
   "erp-garments": 93,
+  "clinic": 48,
   "center": 34,
   "sufra": 64,
   "stores": 61,
@@ -23,10 +25,8 @@
   "masar-android": 2,
   "hr": 34,
   "hr-enterprise": 31,
-  "school": 36,
   "restaurant-pos": 39,
   "hr-pro": 46,
   "erp": 59,
-  "clinic": 48,
   "acc": 52
 }
