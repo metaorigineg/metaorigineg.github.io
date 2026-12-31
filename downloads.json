@@ -1,6 +1,7 @@
 {
   "restaurant": 63,
   "cashier": 79,
+  "cashier-lite": 62,
   "vertex": 64,
   "sufra": 76,
   "stores": 73,
@@ -23,7 +24,6 @@
   "clinic": 63,
   "center": 46,
   "cashier-stores": 74,
-  "cashier-lite": 62,
   "cashier-clothes": 27,
   "acc": 67,
   "acc-new": 68,
